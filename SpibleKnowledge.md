@@ -15,12 +15,12 @@
 ### 手順
 1. 起動する
 2. メニューより設定を開き、MP3出力設定タブから出力するファイルの形式をWAVE形式にする。
-![Step2](/Stnsllet/stnsllet.github.io/wiki/images/step2.png)
-![Step3](/Stnsllet/stnsllet.github.io/wiki/images/step3.png)
+![Step2](https://user-images.githubusercontent.com/19480597/32901852-376daf86-cb34-11e7-904c-2cd74ae89a02.jpg)
+![Step3](https://user-images.githubusercontent.com/19480597/32901861-3dd54a96-cb34-11e7-901f-4a83d6560fff.jpg)
 3. 最初の画面でMP3デコードタブを開き、waveにしたいmp3を選び。デコード開始(注意：そもそもすでにwaveファイルならばここは飛ばしてください)
-![Step4](/Stnsllet/stnsllet.github.io/wiki/images/step4.png)
+![Step4](https://user-images.githubusercontent.com/19480597/32901864-3f49656a-cb34-11e7-85cb-2b6a1640cbfb.jpg)
 4. 最初の画面でMP3エンコードタブを開き、 Step3でデコードされ出力されたwaveファイルを選択してエンコードします。
-![Step5](/Stnsllet/stnsllet.github.io/wiki/images/step5.png)
+![Step5](https://user-images.githubusercontent.com/19480597/32901866-40376684-cb34-11e7-837e-5df211e1f662.jpg)
 
 出力されたファイルが目当てのデータ量が削減されたwaveファイルとなります。
 
