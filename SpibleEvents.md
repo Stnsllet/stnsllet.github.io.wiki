@@ -41,7 +41,7 @@
 * [UserData](#UserData) - ユーザーのデータを変更する  
 * [Window](#Window) - コマンドウインドウを表示  
 * [ZoomIn](#ZoomIn) - 画面の表示位置とアングル変更  
-</details>
+</details>  
 ## <a name="Act"> &lt;Act> </a>
 **キャラを動かす**
 
