@@ -45,11 +45,10 @@
 ## <a name="Act"> &lt;Act> </a>
 **キャラを動かす**
 
-
-
+'''
 <Act name="キャラＩＤ" id= "バトルID" action="アクション名" move="移動先x/y"
 angle="方向" look="方向キャラ" start="開始時間" time="時間" />  
-
+'''
 
 | 属性 | 説明 |
 |:-|:-|
