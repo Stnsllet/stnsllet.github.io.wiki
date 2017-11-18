@@ -3,53 +3,53 @@
 多少改訂し、掲載させていただいています。
 <details>
 <summary>ページショートカット</summary>
-* [Act](#Act) - キャラを動かす
-* [AddLine](#AddLine) - 全体マップの地域をつなぐ
-* [Bat](#Bat) - 戦闘の指示を出す
-* [Cache](#Cache) - データをこっそり読み込む
-* [CallTrans](#CallTrans) - XSLT 変換でイベントを作る
-* [Choice](#Choice) - どれか一つを実行する
-* [ChkFlg](#ChkFlg) - フラグをチェックし、実行する
-* [Command](#Command) - 色々な内部コマンド
-* [Count](#Count) - 数が一定以下になると発動する
-* [Delay](#Delay) - 一定時間経つと発動する
-* [Event](#Event) - フラグを変更し、実行する
-* [House](#House) - 全体マップの位置で発動する
-* [Land](#Land) - Ｍａｐを読み込む
-* [List](#List) - Msgにあわせて実行する
-* [LoadEvent](#LoadEvent) - イベントファイルを読み込む
-* [MAct](#MAct) - 複数キャラを動かす
-* [Member](#Member) - メンバーのデータを設定する
-* [Mode](#Mode) - モードを変更する
-* [Move](#Move) - 戦闘の移動指示を出す
-* [Msg](#Msg) - メッセージを表示する
-* [Param](#Param) - パラメータコマンド
-* [Paty](#Paty) - 戦闘にパーティを追加する
-* [Poly](#Poly) - ポリゴンを表示する
-* [Popup](#Popup) - 画面がとまらないメッセージを表示する
-* [Powered](#Powered) - グラフィカルなウインドウ表示
-* [Range](#Range) - 距離が一定以下になると発動する。
-* [Result](#Result) - 戦闘結果を設定または表示
-* [Rnd](#Rnd) - 確率で実行する
-* [Shop](#Shop) - 販売情報設定
-* [Sound](#Sound) - 音を鳴らす
-* [State](#State) - キャラの状態で発動する。
-* [Timer](#Timer) - 一定時間後に発動する。
-* [Title](#Title) - タイトル文字表示
-* [Tres](#Tres) - 宝箱イベント
-* [Tutorial](#Tutorial) - チュートリアルメッセージを表示する
-* [UserData](#UserData) - ユーザーのデータを変更する
-* [Window](#Window) - コマンドウインドウを表示
-* [ZoomIn](#ZoomIn) - 画面の表示位置とアングル変更
+* [Act](#Act) - キャラを動かす  
+* [AddLine](#AddLine) - 全体マップの地域をつなぐ  
+* [Bat](#Bat) - 戦闘の指示を出す  
+* [Cache](#Cache) - データをこっそり読み込む  
+* [CallTrans](#CallTrans) - XSLT 変換でイベントを作る  
+* [Choice](#Choice) - どれか一つを実行する  
+* [ChkFlg](#ChkFlg) - フラグをチェックし、実行する  
+* [Command](#Command) - 色々な内部コマンド  
+* [Count](#Count) - 数が一定以下になると発動する  
+* [Delay](#Delay) - 一定時間経つと発動する  
+* [Event](#Event) - フラグを変更し、実行する  
+* [House](#House) - 全体マップの位置で発動する  
+* [Land](#Land) - Ｍａｐを読み込む  
+* [List](#List) - Msgにあわせて実行する  
+* [LoadEvent](#LoadEvent) - イベントファイルを読み込む  
+* [MAct](#MAct) - 複数キャラを動かす  
+* [Member](#Member) - メンバーのデータを設定する  
+* [Mode](#Mode) - モードを変更する  
+* [Move](#Move) - 戦闘の移動指示を出す  
+* [Msg](#Msg) - メッセージを表示する  
+* [Param](#Param) - パラメータコマンド  
+* [Paty](#Paty) - 戦闘にパーティを追加する  
+* [Poly](#Poly) - ポリゴンを表示する  
+* [Popup](#Popup) - 画面がとまらないメッセージを表示する  
+* [Powered](#Powered) - グラフィカルなウインドウ表示  
+* [Range](#Range) - 距離が一定以下になると発動する。  
+* [Result](#Result) - 戦闘結果を設定または表示  
+* [Rnd](#Rnd) - 確率で実行する  
+* [Shop](#Shop) - 販売情報設定  
+* [Sound](#Sound) - 音を鳴らす  
+* [State](#State) - キャラの状態で発動する。  
+* [Timer](#Timer) - 一定時間後に発動する。   
+* [Title](#Title) - タイトル文字表示  
+* [Tres](#Tres) - 宝箱イベント  
+* [Tutorial](#Tutorial) - チュートリアルメッセージを表示する  
+* [UserData](#UserData) - ユーザーのデータを変更する  
+* [Window](#Window) - コマンドウインドウを表示  
+* [ZoomIn](#ZoomIn) - 画面の表示位置とアングル変更  
 </details>
 ## <a name="Act"> &lt;Act> </a>
 **キャラを動かす**
 
 
-"""
+"""  
 <Act name="キャラＩＤ" id= "バトルID" action="アクション名" move="移動先x/y"
-angle="方向" look="方向キャラ" start="開始時間" time="時間" />
-"""
+angle="方向" look="方向キャラ" start="開始時間" time="時間" />  
+"""  
 
 | 属性 | 説明 |
 |:-|:-|
