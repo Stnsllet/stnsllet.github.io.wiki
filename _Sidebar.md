@@ -1,6 +1,21 @@
 <details><summary>すぴブレ関連</summary>
+<details><summary>すぴブレマニュアル</summary>
 
-* [すぴブレイベント一覧](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
+* エディット機能
+* フラグ・パラメータ
+* Mapエディット
+* 画像について
+* 重要ファイル
+* データファイル
+* キャラテクスチャ
+* ポリゴン作成
+* [飛び道具作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
+* ウインドウ作成
+* [イベントの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
+* コマンドの書き方
+* ロジック機能
+
+</details>
 * [すぴブレシステム知見](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleKnowledge)
 
 </details>

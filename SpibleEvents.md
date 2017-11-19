@@ -3,7 +3,8 @@
 多少改訂し、掲載させていただいています。
 <details>
 <summary>ページショートカット</summary>
-* [Act](#Act) - キャラを動かす  
+
+* [Act](#Act) - キャラを動かす
 * [AddLine](#AddLine) - 全体マップの地域をつなぐ  
 * [Bat](#Bat) - 戦闘の指示を出す  
 * [Cache](#Cache) - データをこっそり読み込む  
@@ -40,8 +41,10 @@
 * [Tutorial](#Tutorial) - チュートリアルメッセージを表示する  
 * [UserData](#UserData) - ユーザーのデータを変更する  
 * [Window](#Window) - コマンドウインドウを表示  
-* [ZoomIn](#ZoomIn) - 画面の表示位置とアングル変更  
+* [ZoomIn](#ZoomIn) - 画面の表示位置とアングル変更
+
 </details>  
+
 ## <a name="Act"> &lt;Act> </a>
 **キャラを動かす**
 
