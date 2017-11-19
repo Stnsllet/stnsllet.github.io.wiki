@@ -1,4 +1,7 @@
 <details><summary>すぴブレ関連</summary>
+
+* [すぴブレシステム知見](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleKnowledge)
+
 <details><summary>すぴブレマニュアル</summary>
 
 * エディット機能
@@ -16,7 +19,5 @@
 * ロジック機能
 
 </details>
-
-* [すぴブレシステム知見](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleKnowledge)
 
 </details>
