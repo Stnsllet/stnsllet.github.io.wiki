@@ -16,6 +16,7 @@
 * ロジック機能
 
 </details>
+
 * [すぴブレシステム知見](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleKnowledge)
 
 </details>
