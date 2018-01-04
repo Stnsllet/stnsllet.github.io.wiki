@@ -6,7 +6,7 @@ System/AttackObj.xml に追加します。
 追加するにはファイルに<EX/>タグを追加します。  
 <Obj/>はシステムが使っているタグですmp以外は変更しないでください。
 
-各属性は以下のようになっています。
+各属性は以下のようになっています。  
 |name|名前|
 |:-|:-|
 |type|simple：直線状に飛びます<br>arrow：放物線に飛びます<br>burst：味方を巻き込まない<br>chain：部隊全員で攻撃<br>memhit：部下の数だけ攻撃<br>homing：敵を追尾します<br>spread：自分中心に広がる<br>field：広がり、一定ヒットまで留まる<br>liner：直線状に貫く<br>circle：回転しながら広がる<br>bit：回転して守る<br>allhit：周囲全てに攻撃<br>rndhit：ランダムに複数攻撃<br>mow：周囲をなぎ払う攻撃<br>around：周囲全体に攻撃|

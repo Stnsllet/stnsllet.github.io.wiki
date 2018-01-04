@@ -11,11 +11,11 @@
 * 重要ファイル
 * データファイル
 * キャラテクスチャ
-* ポリゴン作成
+* [ポリゴン作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/PolyEdit)
 * [飛び道具作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
-* ウインドウ作成
+* [ウインドウ作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/WindowEdit)
 * [イベントの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
-* コマンドの書き方
+* [コマンドの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/Commands)
 * ロジック機能
 
 </details>
