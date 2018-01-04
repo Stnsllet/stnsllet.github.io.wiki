@@ -5,12 +5,12 @@
 <details><summary>すぴブレマニュアル</summary>
 
 * エディット機能
-* フラグ・パラメータ
-* Mapエディット
-* 画像について
-* 重要ファイル
-* データファイル
-* キャラテクスチャ
+* [フラグ・パラメータ](https://github.com/Stnsllet/stnsllet.github.io/wiki/FlagParam)
+* [Mapエディット](https://github.com/Stnsllet/stnsllet.github.io/wiki/MapEdit)
+* [画像について](https://github.com/Stnsllet/stnsllet.github.io/wiki/ImageFile)
+* [重要ファイル](https://github.com/Stnsllet/stnsllet.github.io/wiki/MainFile)
+* [データファイル](https://github.com/Stnsllet/stnsllet.github.io/wiki/DataFile)
+* [キャラテクスチャ](https://github.com/Stnsllet/stnsllet.github.io/wiki/CharTexture)
 * [ポリゴン作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/PolyEdit)
 * [飛び道具作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
 * [ウインドウ作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/WindowEdit)
