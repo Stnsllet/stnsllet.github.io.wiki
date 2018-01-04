@@ -12,7 +12,7 @@
 * [データファイル](https://github.com/Stnsllet/stnsllet.github.io/wiki/DataFile)
 * [キャラテクスチャ](https://github.com/Stnsllet/stnsllet.github.io/wiki/CharTexture)
 * [ポリゴン作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/PolyEdit)
-* [飛び道具作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/AttackObject)
+* [飛び道具作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/AttackObj)
 * [ウインドウ作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/WindowEdit)
 * [イベントの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/EventDefine)
 * [コマンドの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/Commands)
