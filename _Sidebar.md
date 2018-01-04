@@ -4,7 +4,7 @@
 
 <details><summary>すぴブレマニュアル</summary>
 
-* エディット機能
+* [マニュアルについて](https://github.com/Stnsllet/stnsllet.github.io/wiki/Manual)
 * [フラグ・パラメータ](https://github.com/Stnsllet/stnsllet.github.io/wiki/FlagParam)
 * [Mapエディット](https://github.com/Stnsllet/stnsllet.github.io/wiki/MapEdit)
 * [画像について](https://github.com/Stnsllet/stnsllet.github.io/wiki/ImageFile)
@@ -12,11 +12,11 @@
 * [データファイル](https://github.com/Stnsllet/stnsllet.github.io/wiki/DataFile)
 * [キャラテクスチャ](https://github.com/Stnsllet/stnsllet.github.io/wiki/CharTexture)
 * [ポリゴン作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/PolyEdit)
-* [飛び道具作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
+* [飛び道具作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/AttackObject)
 * [ウインドウ作成](https://github.com/Stnsllet/stnsllet.github.io/wiki/WindowEdit)
-* [イベントの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/SpibleEvents)
+* [イベントの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/EventDefine)
 * [コマンドの書き方](https://github.com/Stnsllet/stnsllet.github.io/wiki/Commands)
-* ロジック機能
+* [ロジック機能](https://github.com/Stnsllet/stnsllet.github.io/wiki/LogicDefine)
 
 </details>
 
