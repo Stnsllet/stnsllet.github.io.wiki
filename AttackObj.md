@@ -7,20 +7,21 @@ System/AttackObj.xml に追加します。
 <Obj/>はシステムが使っているタグですmp以外は変更しないでください。
 
 各属性は以下のようになっています。  
-|name|名前|  
-|:-|:-|  
+
+|name|名前|
+|:-|:-|
 |type|simple：直線状に飛びます<br>arrow：放物線に飛びます<br>burst：味方を巻き込まない<br>chain：部隊全員で攻撃<br>memhit：部下の数だけ攻撃<br>homing：敵を追尾します<br>spread：自分中心に広がる<br>field：広がり、一定ヒットまで留まる<br>liner：直線状に貫く<br>circle：回転しながら広がる<br>bit：回転して守る<br>allhit：周囲全てに攻撃<br>rndhit：ランダムに複数攻撃<br>mow：周囲をなぎ払う攻撃<br>around：周囲全体に攻撃|  
-|speed|一秒あたりの移動ドット数|  
-|range|当たり判定の大きさ|  
-|count|攻撃回数指定。rndhitのみ有効。|  
-|mp|基準消費ＭＰ|  
-|poly|ポリゴン名|  
-|wave|発射時効果音|  
-|mag|0：通常攻撃<br>1：魔法攻撃|  
-|knock|吹き飛ばし効果|  
-|shake|よろめき時間<br>rndhit時は発射間隔|  
-|failhit|味方に当たる|   
-|ex|その他|  
+|speed|一秒あたりの移動ドット数|
+|range|当たり判定の大きさ|
+|count|攻撃回数指定。rndhitのみ有効。|
+|mp|基準消費ＭＰ|
+|poly|ポリゴン名|
+|wave|発射時効果音|
+|mag|0：通常攻撃<br>1：魔法攻撃|
+|knock|吹き飛ばし効果|
+|shake|よろめき時間<br>rndhit時は発射間隔|
+|failhit|味方に当たる|
+|ex|その他|
 
 子の要素を作ると、当たり判定時に子の飛び道具が発生します。   
 ダメージは最後の要素の時に発生します。
@@ -90,6 +91,7 @@ System/AttackObj.xml に追加します。
 ## exについて
 
 属性exはtypeによりその内容が異なります。
+
 |type |効果|  
 |:-|:-|  
 |field|効果時間。<br>1000だとcount×1秒効果が持続する|  
