@@ -101,7 +101,7 @@ waveファイルは音声以外のデータがmp3よりも小さいはずなの�
 ### その他
 |事象|可否|
 |:-|:-:|
-|<Powered>の<Tag>のcol指定にパラメータ指定|<font color="LightGreen">▲</font>|
+|&lt;Powered>の&lt;Tag>のcol指定にパラメータ指定|<font color="LightGreen">▲</font>|
 |ファイル書き込み＆読み込み|<font color="Red">×</font>|
 
 </details>
