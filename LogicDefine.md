@@ -1,5 +1,6 @@
 <details>
 <summary>ページショートカット</summary>
+
 * [ActOk](#ActOk) - 行動可能かチェックする  
 * [Action](#Action) - 行動させる  
 * [CharaInfo](#CharaInfo) - キャラクタ情報の取得  
